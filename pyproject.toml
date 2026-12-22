@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-redaction-audit"
+version = "1.0.0"
+description = "Zero-dependency CLI & library to audit PDFs for leaky black-box redactions (dark rectangles drawn over still-extractable text streams)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Leon Varga", email = "support@derivedlabs.com" },
+]
+keywords = [
+  "pdf",
+  "redaction",
+  "security",
+  "privacy",
+  "audit",
+  "pii",
+  "forensics",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: Legal Industry",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/leonvarga-dev/pdf-redaction-audit"
+Repository = "https://github.com/leonvarga-dev/pdf-redaction-audit"
+Issues = "https://github.com/leonvarga-dev/pdf-redaction-audit/issues"
+"Browser Redactor" = "https://formise.app/tools/redact-pdf"
+
+[project.scripts]
+pdf-redaction-audit = "pdf_redaction_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pdf_redaction_audit*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,47 @@
+{
+  "name": "pdf-redaction-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to audit PDFs for leaky black-box redactions (dark rectangles drawn over still-extractable text streams).",
+  "type": "module",
+  "main": "./lib/audit.mjs",
+  "exports": {
+    ".": "./lib/audit.mjs",
+    "./demo": "./lib/demo.mjs"
+  },
+  "bin": {
+    "pdf-redaction-audit": "./bin/pdf-redaction-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "security",
+    "privacy",
+    "audit",
+    "pii",
+    "forensics",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Leon Varga <support@derivedlabs.com>",
+  "license": "MIT",
+  "homepage": "https://formise.app/tools/redact-pdf",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonvarga-dev/pdf-redaction-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leonvarga-dev/pdf-redaction-audit/issues"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "LICENSE",
+    "README.md"
+  ]
+}
